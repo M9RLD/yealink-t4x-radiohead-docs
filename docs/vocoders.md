@@ -10,6 +10,23 @@ DMR, YSF and D-STAR carry **AMBE** voice, which needs a vocoder. M17 needs **Cod
 
 **Codec2** is a codec module from the app store; it brings M17.
 
+## Software AMBE vocoder (experimental)
+
+A third-party app feed has an experimental software AMBE vocoder, **AMBE (xombe)**, for DMR, YSF and D-STAR without a DVstick or AMBEserver.
+
+!!! danger "Warning"
+    This vocoder is third party and unsupported. It isn't part of the official app store, and its audio may not match a hardware vocoder.
+
+1. On the phone's web setup page, go to **Settings, Apps, Feeds** and add:
+
+    ```
+    https://m9rld.github.io/t4x-radio-vocoders/index.json
+    ```
+
+2. Under **Apps**, install **AMBE (xombe)**. It is listed under RadioHead.
+
+A DVstick or AMBEserver is the recommended transcoder.
+
 ## Which one is used
 
 By default, for each codec:
