@@ -1,0 +1,24 @@
+/* Phone screenshots: keep them at phone size, side by side where there is room */
+.shots { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+.shots figure { margin: 0; flex: 1 1 0; min-width: 220px; max-width: 400px; }
+.shots img { width: 100%; border-radius: 4px; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35); }
+.shots figcaption { font-size: 0.7rem; margin-top: 0.3rem; }
+img.shot { max-width: 400px; width: 100%; border-radius: 4px; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35); }
+img.web { border: 1px solid var(--md-default-fg-color--lightest); border-radius: 4px; }
+
+/* Click to expand (javascripts/lightbox.js) */
+.shots img, img.shot, img.web { cursor: zoom-in; }
+.lightbox {
+  position: fixed; inset: 0; z-index: 1000;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  background: rgba(0, 0, 0, 0.85); cursor: zoom-out; padding: 2rem;
+}
+.lightbox img {
+  max-width: 100%; max-height: calc(100% - 2.5rem); object-fit: contain;
+  image-rendering: auto; border-radius: 4px; box-shadow: 0 4px 24px rgba(0, 0, 0, 0.6);
+}
+.lightbox p { color: #eee; margin: 0.8rem 0 0; font-size: 0.8rem; }
+
+/* Keys (++Mute++ and the like): larger than Material's default, most of all in tables */
+.md-typeset .keys kbd { font-size: 0.85em; padding: 0.15em 0.5em; }
+.md-typeset table:not([class]) .keys kbd { font-size: 0.8rem; }

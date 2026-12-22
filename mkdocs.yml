@@ -1,0 +1,68 @@
+site_name: RadioHead
+site_description: How to use RadioHead, the radio control head app for Yealink T4x phones running yealink-t4x-linux.
+copyright: RadioHead is AGPL-3.0-or-later
+site_url: https://m9rld.github.io/yealink-t4x-radiohead-docs/
+repo_url: https://github.com/M9RLD/yealink-t4x-radiohead-docs
+repo_name: yealink-t4x-radiohead-docs
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  logo: images/icon.png
+  favicon: images/favicon.png
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: black
+      accent: green
+      toggle:
+        icon: material/brightness-7
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: green
+      toggle:
+        icon: material/brightness-4
+        name: Light mode
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/lightbox.js
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.keys
+
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Using RadioHead:
+      - Screens and keys: screens-and-keys.md
+      - Channels and zones: channels-and-zones.md
+      - Last heard and the menu: last-heard-and-menu.md
+  - Modes:
+      - DMR, YSF and D-STAR: dmr-ysf-dstar.md
+      - M17: m17.md
+      - EchoLink and AllStarLink: echolink-allstar.md
+      - SDR receiver: sdr.md
+      - RadioFoundry radio: radiofoundry.md
+  - Configuration:
+      - Code Plug: code-plug.md
+      - Vocoders: vocoders.md
+  - Adding a mode: adding-a-mode.md
+  - Troubleshooting: troubleshooting.md
