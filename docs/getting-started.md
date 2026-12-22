@@ -4,7 +4,7 @@
 
 - A Yealink **T48S** or **T46S** running [yealink-t4x-linux](https://github.com/yealink-t4x-linux/yealink-t4x-linux). The browser code plug editor needs firmware with app API level 14 or later; older firmware can still upload a code plug file.
 - A network connection that can reach the servers you want to use.
-- For DMR, YSF or D-STAR: an AMBE vocoder, either a **DVstick** in the phone's USB socket, an **AMBEserver** on your network, or a codec module. See [Vocoders](vocoders.md).
+- For DMR, YSF or D-STAR: an AMBE vocoder, either a **DVstick** in the phone's USB socket, an **AMBEserver** on your network, or a codec module, such as the [experimental software vocoder](vocoders.md#software-ambe-vocoder-experimental) from a third-party app feed. See [Vocoders](vocoders.md).
 - For M17: the **Codec2** module from the app store.
 
 ## Install the app
